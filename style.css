@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: #f5f7fb;
+    padding: 20px;
+}
+
+
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a3e68;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+#settings {
+    background: red;
+}
+
+#navbar h1 {
+    font-size: 20px;
+}
+
+#navbar button {
+    margin-left: 10px;
+    padding: 8px 12px;
+    border: none;
+    background: white;
+    color: #1a3e68;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.card-cont {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.card-cont div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+
+.chart {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    height: 300px;
+    width: 300px;
+}
+
+
+.filter-cont {
+    margin-bottom: 10px;
+}
+
+.filter-cont button {
+    padding: 8px 12px;
+    margin-right: 5px;
+    border: none;
+    background: #1a3e68;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background: #1a3e68;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+
+#settings {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#settings h2 {
+    margin-bottom: 15px;
+}
+
+#settings div {
+    margin-bottom: 15px;
+}
+
+#settings input,
+#settings select {
+    width: 100%;
+    padding: 8px;
+}
+
+
+#modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#modalContent {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+#modalContent input,
+#modalContent select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+#modalContent button {
+    padding: 8px 12px;
+    margin-right: 5px;
+    border: none;
+    background: #1a3e68;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
